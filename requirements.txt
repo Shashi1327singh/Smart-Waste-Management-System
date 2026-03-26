@@ -1,0 +1,7 @@
+torch
+torchvision
+opencv-python
+pyserial
+paho-mqtt
+Flask
+pandas
